@@ -490,25 +490,15 @@ a cloud API.
 
 Potential extensions include:
 
--   Support for additional Ollama models
 -   Groq/OpenAI/other LLM providers
 -   Website preview inside the Streamlit application
--   Automatic ZIP export
 -   Multi-page website generation
 -   GitHub repository export
--   Automated browser-based testing
--   Accessibility scoring
--   SEO analysis
--   Image generation integration
 -   RAG-based design/component libraries
 -   Human approval checkpoints
 -   Agent retry and quality-scoring loops
 -   Deployment integrations
 
-## 📄 License
-
-No license is specified in the current project files. Add a license
-before distributing the project publicly.
 
 ## 👨‍💻 Project Summary
 
